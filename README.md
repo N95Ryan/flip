@@ -1,8 +1,20 @@
-# Flip 🥋
+<p align="center">
+  <img alt="Flip — Your judo companion app: technique library & training journal." src="assets/flip-readme-banner.png">
+</p>
+
+<p align="center">
+  <a href="#features-">Features</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#getting-started-">Getting started</a> ·
+  <a href="#aws-deployment-on-demand-demo-">AWS demo</a> ·
+  <a href="#api-routes">API</a> ·
+  <a href="#security-">Security</a> ·
+  <a href="#tests-">Tests</a>
+</p>
 
 > Your judo companion app: technique library & training journal.
 
-Flip is a mobile app built for judokas. Free access to a structured technique library (positions, throws, rules, glossary), and a premium training journal behind a Stripe paywall.
+**Flip** is a mobile app built for judokas. Free access to a structured technique library (positions, throws, rules, glossary), and a premium training journal behind a Stripe paywall.
 
 ---
 
@@ -26,6 +38,7 @@ Flip is a mobile app built for judokas. Free access to a structured technique li
 
 ```
 Flip/
+├── assets/  # README assets
 ├── front/   # Expo (React Native, TypeScript)
 └── back/    # Go (Chi): REST API, billing, webhooks
     ├── Dockerfile           # multi-stage build, distroless image
